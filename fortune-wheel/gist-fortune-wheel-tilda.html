@@ -852,6 +852,38 @@
   }
 </style>
 
+<style id="gj-fw-theme">
+  /* Светлая тема сайта Gist Jewellery */
+  .gj-fw { color: #2b1c12; }
+  .gj-fw__backdrop { background: radial-gradient(circle at 50% 42%, rgba(199, 166, 106, 0.18), transparent 42%), rgba(20, 12, 8, 0.55); }
+  .gj-fw__dialog { border-color: rgba(163, 117, 81, 0.45); background: radial-gradient(circle at 82% 40%, rgba(199, 166, 106, 0.18), transparent 38%), radial-gradient(circle at 0 0, rgba(199, 166, 106, 0.14), transparent 34%), linear-gradient(135deg, #fbf7ef 0%, #f3ede2 56%, #f8f2e7 100%); box-shadow: 0 40px 120px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.6); }
+  .gj-fw__dialog::before { background: linear-gradient(90deg, transparent, rgba(163, 117, 81, 0.6), transparent); }
+  .gj-fw--won .gj-fw__dialog { box-shadow: 0 40px 120px rgba(0, 0, 0, 0.45), 0 0 70px rgba(199, 166, 106, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.7); }
+  .gj-fw__close { border-color: rgba(163, 117, 81, 0.35); background: rgba(255, 255, 255, 0.75); color: #5a3d22; }
+  .gj-fw__close:hover { border-color: #a37551; background: #fff; }
+  .gj-fw__brand-fallback { color: #351f12; }
+  .gj-fw__eyebrow { color: #a37551; }
+  .gj-fw__eyebrow::before { background: linear-gradient(90deg, #c7a66a, #a37551); }
+  .gj-fw__title { color: #2b1c12; }
+  .gj-fw__title em { color: #a37551; }
+  .gj-fw__text { color: #6b5a49; }
+  .gj-fw__guarantee { border-color: rgba(163, 117, 81, 0.35); background: linear-gradient(110deg, rgba(199, 166, 106, 0.18), rgba(199, 166, 106, 0.06)); color: #5a3d22; }
+  .gj-fw__note { color: #8b7a68; }
+  .gj-fw__note::before { background: #c7a66a; }
+  .gj-fw__result-title { color: #a37551; }
+  .gj-fw__result-description { color: #6b5a49; }
+  .gj-fw__code-label { color: #8b7a68; }
+  .gj-fw__code { border-color: rgba(163, 117, 81, 0.4); background: rgba(199, 166, 106, 0.14); color: #5a3d22; box-shadow: none; }
+  .gj-fw__copy { border-color: rgba(163, 117, 81, 0.45); color: #5a3d22; }
+  .gj-fw__copy:hover { background: rgba(199, 166, 106, 0.18); color: #2b1c12; }
+  .gj-fw__secondary { color: #8b7a68; }
+  .gj-fw__terms { color: #9b8b7a; }
+  .gj-fw__hint { color: #8b7a68; }
+  .gj-fw__light { background: radial-gradient(circle at 28% 18%, rgba(255, 255, 255, 0.35), transparent 27%), linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, transparent 42%, rgba(0, 0, 0, 0.08) 100%); box-shadow: inset 0 0 24px rgba(255, 234, 192, 0.12), inset -12px -18px 32px rgba(0, 0, 0, 0.1); }
+</style>
+
+
+
 <div class="gj-fw" id="gj-fortune-wheel" hidden>
   <div class="gj-fw__backdrop" data-gj-fw-close></div>
 
@@ -862,16 +894,6 @@
     <div class="gj-fw__layout">
       <div class="gj-fw__panel">
         <div class="gj-fw__brand" aria-label="Gist Jewellery">
-          <div class="gj-fw__brand-paw" aria-hidden="true">
-            <svg class="gj-fw__brand-paw-fallback" data-gj-fw-paw-fallback viewBox="0 0 48 48">
-              <ellipse cx="14" cy="13" rx="5" ry="7" transform="rotate(-24 14 13)"></ellipse>
-              <ellipse cx="34" cy="13" rx="5" ry="7" transform="rotate(24 34 13)"></ellipse>
-              <ellipse cx="7" cy="25" rx="4.5" ry="6" transform="rotate(-38 7 25)"></ellipse>
-              <ellipse cx="41" cy="25" rx="4.5" ry="6" transform="rotate(38 41 25)"></ellipse>
-              <path d="M24 21c-9 0-16 9-14 16 1.5 5.2 7 5.4 14 3.8 7 1.6 12.5 1.4 14-3.8 2-7-5-16-14-16Z"></path>
-            </svg>
-            <img data-gj-fw-brand-paw alt="" hidden>
-          </div>
           <div>
             <span class="gj-fw__brand-fallback" data-gj-fw-logo-fallback>gist jewellery</span>
             <img class="gj-fw__brand-logo" data-gj-fw-brand-logo alt="Gist Jewellery" hidden>
@@ -880,10 +902,9 @@
 
         <div data-gj-fw-intro>
           <p class="gj-fw__eyebrow">Gist Jewellery · Первая встреча</p>
-          <h2 class="gj-fw__title" id="gj-fw-title">Подарок<br><em>от удачи</em></h2>
-          <p class="gj-fw__text">Первое знакомство с Gist хочется сделать особенным. Крутите колесо — здесь нет пустых секторов, только приятные бонусы для вашего заказа.</p>
-          <p class="gj-fw__guarantee">Каждый сектор — подарок</p>
-          <p class="gj-fw__note">Одно вращение. Один персональный код.<br>Выбирайте украшение — остальное сделает удача.</p>
+          <h2 class="gj-fw__title" id="gj-fw-title">Подарок<br><em>от кати</em></h2>
+          <p class="gj-fw__text"></p>
+          <p class="gj-fw__note">Одно вращение. Один персональный код.<br></p>
         </div>
 
         <div data-gj-fw-result aria-live="polite" hidden>
@@ -915,7 +936,7 @@
             <span data-gj-fw-spin-label>КРУТИТЬ</span>
           </button>
         </div>
-        <p class="gj-fw__hint" data-gj-fw-hint>Нажмите на колесо — удача сделает остальное</p>
+        <p class="gj-fw__hint" data-gj-fw-hint>Нажмите на колесо </p>
       </div>
     </div>
   </section>
@@ -1049,15 +1070,15 @@
       var logo = root.querySelector("[data-gj-fw-brand-logo]");
       var paw = root.querySelector("[data-gj-fw-brand-paw]");
 
-      if (logoSource && logoSource.getAttribute("src")) {
+      if (logoSource && logo && logoSource.getAttribute("src")) {
         logo.src = logoSource.getAttribute("src");
         logo.hidden = false;
-        root.querySelector("[data-gj-fw-logo-fallback]").hidden = true;
+        var lf = root.querySelector("[data-gj-fw-logo-fallback]"); if (lf) lf.hidden = true;
       }
-      if (pawSource && pawSource.getAttribute("src")) {
+      if (pawSource && paw && pawSource.getAttribute("src")) {
         paw.src = pawSource.getAttribute("src");
         paw.hidden = false;
-        root.querySelector("[data-gj-fw-paw-fallback]").hidden = true;
+        var pf = root.querySelector("[data-gj-fw-paw-fallback]"); if (pf) pf.hidden = true;
       }
     }
 
