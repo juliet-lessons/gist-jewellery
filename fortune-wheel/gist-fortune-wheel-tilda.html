@@ -947,7 +947,7 @@
     prizes: [
       {
         id: "discount-10",
-        label: ["СКИДКА", "10%"],
+        label: ["−10%"],
         title: "Скидка 10%",
         description: "Небольшой знак внимания к вашему первому заказу. Сохраните персональный код и используйте его при оформлении.",
         codePrefix: "GJ10",
@@ -957,7 +957,7 @@
       },
       {
         id: "gift-wrap",
-        label: ["УПАКОВКА", "В ПОДАРОК"],
+        label: ["Подарок"],
         title: "Упаковка в подарок",
         description: "Ваше украшение будет упаковано особенно красиво. Сохраните код и укажите его при оформлении заказа.",
         codePrefix: "GJPACK",
@@ -967,7 +967,7 @@
       },
       {
         id: "discount-30",
-        label: ["СКИДКА", "30%"],
+        label: ["−30%"],
         title: "Скидка 30%",
         description: "Сегодня удача особенно щедра к вам. Сохраните персональный код и используйте его при оформлении заказа.",
         codePrefix: "GJ30",
@@ -977,7 +977,7 @@
       },
       {
         id: "free-delivery",
-        label: ["ДОСТАВКА", "В ПОДАРОК"],
+        label: ["Доставка"],
         title: "Доставка в подарок",
         description: "Приятный бонус к вашей покупке — доставка за наш счёт по условиям акции. Сохраните код до оформления заказа.",
         codePrefix: "GJSHIP",
@@ -987,7 +987,7 @@
       },
       {
         id: "secret-promo",
-        label: ["СЕКРЕТНЫЙ", "ПРОМОКОД"],
+        label: ["Секрет"],
         title: "Секретный промокод",
         description: "Вам открылось особое предложение от Gist. Сохраните персональный код — именно он активирует ваш секретный приз.",
         codePrefix: "GJSECRET",
@@ -997,7 +997,7 @@
       },
       {
         id: "order-surprise",
-        label: ["СЮРПРИЗ", "К ЗАКАЗУ"],
+        label: ["Сюрприз"],
         title: "Сюрприз к заказу",
         description: "К вашему украшению отправится небольшой приятный сюрприз. Сохраните код и укажите его при оформлении заказа.",
         codePrefix: "GJGIFT",
@@ -1255,8 +1255,7 @@
         svg.appendChild(path);
 
         var labelPoint = pointAt(middleAngle, 157);
-        var labelRotation = index * segmentAngle;
-        if (labelRotation > 90 && labelRotation < 270) labelRotation += 180;
+        var labelRotation = 0;
 
         var text = svgElement("text", {
           x: 0,
@@ -1268,14 +1267,17 @@
           "class": "gj-fw__label"
         });
 
-        prize.label.forEach(function (line, lineIndex) {
+        var lines = Array.isArray(prize.label) ? prize.label : [String(prize.label)];
+        var single = lines.length === 1;
+        lines.forEach(function (line, lineIndex) {
           var isPercent = line.indexOf("%") !== -1;
+          var fontSize = single ? (isPercent ? 27 : 18) : (lineIndex === 0 ? 12.5 : (isPercent ? 27 : 16));
           var tspan = svgElement("tspan", {
             x: 0,
-            dy: lineIndex === 0 ? -14 : 28,
-            "font-size": lineIndex === 0 ? 12.5 : (isPercent ? 27 : 16),
-            "font-weight": lineIndex === 0 ? 500 : 700,
-            "letter-spacing": lineIndex === 0 ? 1.5 : 0.7
+            dy: single ? 0 : (lineIndex === 0 ? -14 : 28),
+            "font-size": fontSize,
+            "font-weight": single ? 700 : (lineIndex === 0 ? 500 : 700),
+            "letter-spacing": single ? 0.8 : (lineIndex === 0 ? 1.5 : 0.7)
           });
           tspan.textContent = line;
           text.appendChild(tspan);
@@ -1547,6 +1549,7 @@
     if (CONFIG.testMode || (!savedState.seen && !hasSeenCookie())) {
       window.setTimeout(open, CONFIG.autoOpenDelay);
     }
+    window.GistFortuneWheel = { open: open, close: close, getState: readState };
   }
 
   if (document.readyState === "loading") {
