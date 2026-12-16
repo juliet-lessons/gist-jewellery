@@ -1,0 +1,116 @@
+{
+  "pages": [
+    {
+      "url": "https://gistjewellery.ru/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "url": "https://gistjewellery.ru/privacy",
+      "file": "privacy.html",
+      "status": 200
+    },
+    {
+      "url": "https://gistjewellery.ru/approval",
+      "file": "approval.html",
+      "status": 200
+    },
+    {
+      "url": "https://gistjewellery.ru/tproduct/184799430953-nabor-serdechko-s-mishkami",
+      "file": "tproduct-nabor-serdechko-s-mishkami.html",
+      "status": 200
+    },
+    {
+      "url": "https://gistjewellery.ru/404",
+      "file": "404.html",
+      "status": 404
+    }
+  ],
+  "downloaded": {
+    "https://static.tildacdn.com/tild6664-3130-4136-b732-376137366339/Group_343.png": "462227992d-Group_343.png",
+    "https://ws.tildacdn.com/": "1e69b2643b-file",
+    "https://static.tildacdn.com/": "cbf2e2f28e-file",
+    "https://static.tildacdn.com/tild6330-6665-4563-a633-303235366132/Group_344.png": "698ff21bf3-Group_344.png",
+    "https://neo.tildaapi.com/js/tilda-fallback-1.0.min.js": "55277905c7-tilda-fallback-1.0.min.js",
+    "https://static.tildacdn.com/css/tilda-grid-3.0.min.css": "d329e63da9-tilda-grid-3.0.min.css",
+    "https://static.tildacdn.com/ws/project10580251/tilda-blocks-page135896506.min.css?t=1797245549": "f29c0ce049-tilda-blocks-page135896506.min.css",
+    "https://static.tildacdn.com/css/tilda-animation-2.0.min.css": "0004f3d409-tilda-animation-2.0.min.css",
+    "https://static.tildacdn.com/css/tilda-menusub-1.1.min.css": "8b8d5426ac-tilda-menusub-1.1.min.css",
+    "https://static.tildacdn.com/css/tilda-menu-widgeticons-1.0.min.css": "80d709d246-tilda-menu-widgeticons-1.0.min.css",
+    "https://static.tildacdn.com/css/tilda-menu-burger-1.0.min.css": "88832f1e03-tilda-menu-burger-1.0.min.css",
+    "https://static.tildacdn.com/css/tilda-forms-1.0.min.css": "fa470f65bb-tilda-forms-1.0.min.css",
+    "https://static.tildacdn.com/css/tilda-wishlist-1.0.min.css": "75fd92b22f-tilda-wishlist-1.0.min.css",
+    "https://static.tildacdn.com/css/tilda-cart-1.0.min.css": "8de873fbd6-tilda-cart-1.0.min.css",
+    "https://static.tildacdn.com/css/tilda-cards-1.0.min.css": "87e4765b3f-tilda-cards-1.0.min.css",
+    "https://static.tildacdn.com/css/tilda-popup-1.1.min.css": "6bbcb1304e-tilda-popup-1.1.min.css",
+    "https://static.tildacdn.com/css/tilda-slds-1.4.min.css": "e4e72356df-tilda-slds-1.4.min.css",
+    "https://static.tildacdn.com/css/tilda-catalog-1.2.min.css": "10a9061529-tilda-catalog-1.2.min.css",
+    "https://static.tildacdn.com/css/tilda-zoom-2.0.min.css": "2de7f4dca7-tilda-zoom-2.0.min.css",
+    "https://static.tildacdn.com/js/tilda-polyfill-1.0.min.js": "10c37ace63-tilda-polyfill-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-scripts-3.0.min.js": "650635a9cc-tilda-scripts-3.0.min.js",
+    "https://static.tildacdn.com/ws/project10580251/tilda-blocks-page135896506.min.js?t=1797245549": "571cb23840-tilda-blocks-page135896506.min.js",
+    "https://static.tildacdn.com/js/tilda-lazyload-1.0.min.js": "4e3898e93c-tilda-lazyload-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-animation-2.0.min.js": "65742bf276-tilda-animation-2.0.min.js",
+    "https://static.tildacdn.com/js/tilda-menusub-1.1.min.js": "c96c1ece40-tilda-menusub-1.1.min.js",
+    "https://static.tildacdn.com/js/tilda-menu-1.1.min.js": "038b9d7ab9-tilda-menu-1.1.min.js",
+    "https://static.tildacdn.com/js/tilda-menu-widgeticons-1.0.min.js": "bdb98d6a5e-tilda-menu-widgeticons-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-menu-burger-1.0.min.js": "b670dab849-tilda-menu-burger-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-widget-positions-1.0.min.js": "d8d4706493-tilda-widget-positions-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-forms-1.0.min.js": "b7b4c8ea3c-tilda-forms-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-wishlist-1.0.min.js": "a6e2736023-tilda-wishlist-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-cart-1.1.min.js": "899561d595-tilda-cart-1.1.min.js",
+    "https://static.tildacdn.com/js/tilda-zero-1.2.min.js": "39776069fe-tilda-zero-1.2.min.js",
+    "https://static.tildacdn.com/js/tilda-cards-1.0.min.js": "47982b99c5-tilda-cards-1.0.min.js",
+    "https://static.tildacdn.com/js/hammer.min.js": "a434a36342-hammer.min.js",
+    "https://static.tildacdn.com/js/tilda-slds-1.4.min.js": "b25aa13760-tilda-slds-1.4.min.js",
+    "https://static.tildacdn.com/js/tilda-products-1.0.min.js": "a754cc9b37-tilda-products-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-catalog-1.2.min.js": "6e59fe7b6f-tilda-catalog-1.2.min.js",
+    "https://static.tildacdn.com/js/tilda-slider-1.0.min.js": "086d9a83e9-tilda-slider-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-text-clamp.min.js": "7adb08efb4-tilda-text-clamp.min.js",
+    "https://static.tildacdn.com/js/tilda-zoom-2.0.min.js": "4a0babb55d-tilda-zoom-2.0.min.js",
+    "https://static.tildacdn.com/js/tilda-zero-scale-1.0.min.js": "8f3866c30e-tilda-zero-scale-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-events-1.0.min.js": "47298d458f-tilda-events-1.0.min.js",
+    "https://static.tildacdn.com/js/tilda-searchwidget-": "c16874eac5-tilda-searchwidget-",
+    "https://search.tildacdn.com/static/tilda-searchwidget-": "c4d16bd0e6-tilda-searchwidget-",
+    "https://static.tildacdn.com/css/tilda-searchwidget-": "a3015cb197-tilda-searchwidget-",
+    "https://static.tildacdn.com/js/tilda-phone-mask-1.1.min.js": "c71a9a5ce0-tilda-phone-mask-1.1.min.js",
+    "https://static.tildacdn.com/tild6230-6131-4433-b264-346333666638/Subtract.png": "5c2a9d76ff-Subtract.png",
+    "https://thb.tildacdn.com/tild6230-6131-4433-b264-346333666638/-/resize/20x/Subtract.png": "79414533e2-Subtract.png",
+    "https://static.tildacdn.com/img/tildacopy.png": "8a6cf56298-tildacopy.png",
+    "https://static.tildacdn.com/js/tilda-stat-1.0.min.js": "2fbb77f844-tilda-stat-1.0.min.js",
+    "https://neo.tildacdn.com/js/tilda-fallback-1.0.min.js": "3087985932-tilda-fallback-1.0.min.js",
+    "https://static.tildacdn.com/ws/project10580251/tilda-blocks-page154294296.min.css?t=1793278392": "8bda85a8a4-tilda-blocks-page154294296.min.css",
+    "https://static.tildacdn.com/ws/project10580251/tilda-blocks-page154294296.min.js?t=1793278392": "969f3ffe49-tilda-blocks-page154294296.min.js",
+    "https://static.tildacdn.com/ws/project10580251/tilda-blocks-page154304276.min.css?t=1793278392": "7fe4fd7a23-tilda-blocks-page154304276.min.css",
+    "https://static.tildacdn.com/ws/project10580251/tilda-blocks-page154304276.min.js?t=1793278392": "3fdf97e5d0-tilda-blocks-page154304276.min.js",
+    "https://static.tildacdn.com/stor3332-3230-4163-a566-623362323432/1a80951c0e4b9326196d39136c18db4f.jpg": "bcfe784051-1a80951c0e4b9326196d39136c18db4f.jpg",
+    "https://static.tildacdn.com/ws/project10580251/tilda-blocks-page229218009.min.css?t=1793278392": "06ab4c80d2-tilda-blocks-page229218009.min.css",
+    "https://static.tildacdn.com/ws/project10580251/tilda-blocks-page229218009.min.js?t=1793278392": "2dde3610e7-tilda-blocks-page229218009.min.js",
+    "https://static.tildacdn.com/tild3131-3961-4333-a433-616666356231/Group_342.png": "087f6bf5c4-Group_342.png",
+    "https://thb.tildacdn.com/tild3131-3961-4333-a433-616666356231/-/resize/20x/Group_342.png": "7a8a217395-Group_342.png",
+    "https://static.tildacdn.com/tild3734-6436-4235-b138-353266336665/montserrat_semibold.woff": "9aa0f2a557-montserrat_semibold.woff",
+    "https://static.tildacdn.com/tild6339-3837-4230-b461-373731326435/Lora-Regular.woff": "cfc4a984b7-Lora-Regular.woff",
+    "https://static.tildacdn.com/tild6362-3130-4964-a433-376232663331/MarcellusSC-Regular.woff": "44ccf8bd72-MarcellusSC-Regular.woff",
+    "https://static.tildacdn.com/ws/project10580251/9aa0f2a557-montserrat_semibold.woff": "416516975a-9aa0f2a557-montserrat_semibold.woff",
+    "https://static.tildacdn.com/ws/project10580251/cfc4a984b7-Lora-Regular.woff": "66c59914b0-cfc4a984b7-Lora-Regular.woff",
+    "https://static.tildacdn.com/ws/project10580251/44ccf8bd72-MarcellusSC-Regular.woff": "ec130533c8-44ccf8bd72-MarcellusSC-Regular.woff"
+  },
+  "failed": [
+    {
+      "url": "https://ws.tildacdn.com/",
+      "status": 403
+    },
+    {
+      "url": "https://static.tildacdn.com/js/tilda-searchwidget-",
+      "status": 404
+    },
+    {
+      "url": "https://static.tildacdn.com/css/tilda-searchwidget-",
+      "status": 404
+    },
+    {
+      "url": "https://search.tildacdn.com/static/tilda-searchwidget-",
+      "status": 404
+    }
+  ]
+}
