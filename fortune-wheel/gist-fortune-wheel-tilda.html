@@ -1078,6 +1078,17 @@
       }
     }
 
+    function hasSeenCookie() {
+      return document.cookie.split("; ").indexOf("gj_fw_seen=1") !== -1;
+    }
+
+    function markSeenCookie() {
+      try {
+        var expires = new Date(Date.now() + 31536000000).toUTCString();
+        document.cookie = "gj_fw_seen=1; expires=" + expires + "; path=/; SameSite=Lax";
+      } catch (error) {}
+    }
+
     function random() {
       if (window.crypto && window.crypto.getRandomValues) {
         var values = new Uint32Array(1);
@@ -1335,6 +1346,7 @@
       document.body.style.overflow = "hidden";
 
       if (!CONFIG.testMode) {
+        markSeenCookie();
         var state = readState();
         state.seen = true;
         if (!state.firstSeenAt) state.firstSeenAt = new Date().toISOString();
@@ -1394,6 +1406,9 @@
     }
 
     function showResult(prize, code) {
+      try {
+        document.dispatchEvent(new CustomEvent("gj-fortune-prize", { detail: { code: code, prizeId: prize.id } }));
+      } catch (error) {}
       root.querySelector("[data-gj-fw-prize]").textContent = prize.title;
       root.querySelector("[data-gj-fw-description]").textContent = prize.description;
       root.querySelector("[data-gj-fw-code]").textContent = code;
@@ -1529,7 +1544,7 @@
     buildWheel();
 
     var savedState = readState();
-    if (CONFIG.testMode || !savedState.seen) {
+    if (CONFIG.testMode || (!savedState.seen && !hasSeenCookie())) {
       window.setTimeout(open, CONFIG.autoOpenDelay);
     }
   }
